@@ -1,5 +1,41 @@
 # @stll/ui
 
+## 0.135.0
+
+### Minor Changes
+
+- [#12770](https://github.com/stella/stella/pull/12770) [`de9cdd1`](https://github.com/stella/stella/commit/de9cdd1bb9148275b760cf1655a8ef7049ffce20) Thanks [@jan-kubica](https://github.com/jan-kubica)! - The theme no longer defines the `category-tile` utility.
+
+- [#12805](https://github.com/stella/stella/pull/12805) [`82b5ab3`](https://github.com/stella/stella/commit/82b5ab36ce5de7e9da343ba14120080e59f6033a) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `MenuRadioGroup` passes `onValueChange` the type of its `value`.
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `PopoverTrigger` takes `appearance="field"`: the box of a form field that opens the popover.
+
+- [#12743](https://github.com/stella/stella/pull/12743) [`c363a9b`](https://github.com/stella/stella/commit/c363a9b3807c0362b9bd74d7a5863744136d34a1) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Add `CappedItems`, which shows a list's first rows and one row for the rest. Small headings, sheet labels and tabs no longer draw their text in capitals.
+
+- [#12734](https://github.com/stella/stella/pull/12734) [`d9bb7fc`](https://github.com/stella/stella/commit/d9bb7fceb289638c5b0648dee2cc4c5c4413775c) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Add `primaryLoading` to `SplitButton`: the primary action shows the button's own loader while it runs.
+
+- [#12761](https://github.com/stella/stella/pull/12761) [`2d03fec`](https://github.com/stella/stella/commit/2d03fec98d4631ae7bef6a71a45c44c4ff42270b) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Added `DottedDetail`: words with a light dotted underline that open a small card on a resting pointer, a tap, Enter or Space. `AiLabel` uses it and takes a `title`; `TooltipFactTrigger` is gone from `@stll/ui`, `@stll/ui/tooltip` and `@stll/ui/components/tooltip`, use `DottedDetail` instead.
+
+- [#12743](https://github.com/stella/stella/pull/12743) [`c363a9b`](https://github.com/stella/stella/commit/c363a9b3807c0362b9bd74d7a5863744136d34a1) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `LandingLayout` takes `scrolls="page"` for columns whose lists grow with the page, and an opened `CappedItems` always offers the way back.
+
+- [#12739](https://github.com/stella/stella/pull/12739) [`cac6433`](https://github.com/stella/stella/commit/cac643342ec16ba0c0c1eaf21eee8ebce510561e) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `ReviewCommentCard` takes `onEdit` and `editLabel`, a button to change the comment beside the one that deletes it.
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `SettingsRow` takes `control`: `fill` gives a field, or a value with its action, its own full line in a narrow window; a title without a description leaves a short action on its line.
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Add `ListDayHeading`, the strip that names the day in a list that runs by day, and draw the captions of `DateRangeFilter` as `Label variant="muted"` does.
+
+- [#12770](https://github.com/stella/stella/pull/12770) [`de9cdd1`](https://github.com/stella/stella/commit/de9cdd1bb9148275b760cf1655a8ef7049ffce20) Thanks [@jan-kubica](https://github.com/jan-kubica)! - The `sm` tab strip is as tall as the `sm` search field at every width. `ToggleGroup` takes an `appearance`: `strip` draws a filter over a list like that tab strip.
+
+### Patch Changes
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Keep room above and below a field trigger's value when it wraps to more than one line.
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - `LabelFace` draws the `muted` caption as well, so a filter bar keeps its captions while it loads.
+
+- [#12674](https://github.com/stella/stella/pull/12674) [`f776206`](https://github.com/stella/stella/commit/f7762063c8019bdf9c0492f9813448ed1026fd36) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Notices stand at the top while a dialog, alert dialog or sheet is open, and the surface keeps room for them.
+
+- [#12740](https://github.com/stella/stella/pull/12740) [`6565a7b`](https://github.com/stella/stella/commit/6565a7bd9cde402415cf9ff0978e85ccbbe938b9) Thanks [@jan-kubica](https://github.com/jan-kubica)! - A settings row keeps its title and line at the row's start edge in every reading direction.
+
 ## 0.134.0
 
 ### Minor Changes

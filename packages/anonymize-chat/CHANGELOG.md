@@ -1,5 +1,11 @@
 # @stll/anonymize-chat
 
+## 0.9.0
+
+### Minor Changes
+
+- [#12823](https://github.com/stella/stella/pull/12823) [`044ad3e`](https://github.com/stella/stella/commit/044ad3ef0cfc945ea43266ab076523ef9941c91d) Thanks [@jan-kubica](https://github.com/jan-kubica)! - Use @stll/anonymize-wasm 5.0.1 and redact numbers under its new "reference number" label: Czech and Slovak contract, order, invoice, project and payment numbers, and codes with a year in them, such as `INV-2024-0042`, in any language.
+
 ## 0.8.0
 
 ### Minor Changes
